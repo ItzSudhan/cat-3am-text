@@ -1,7 +1,7 @@
 """Writes one 3 A.M. text from a cat to its human to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-TEXT = "Don't come downstairs. Everything is fine. The plant and I had words."
+TEXT = "Sorry about the screaming in the hallway. It wasn't about anything. I just had to get it out."
 
 
 def main():
